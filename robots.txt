@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thiqa-english-academy.netlify.app/sitemap.xml
